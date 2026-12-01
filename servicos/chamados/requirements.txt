@@ -3,5 +3,5 @@ uvicorn[standard]==0.54.0
 SQLAlchemy==2.1.6
 pydantic==2.14.2
 PyJWT==2.15.1
-httpx==0.28.1
+httpx==0.29.0
 redis==6.4.0
